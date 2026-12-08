@@ -1,0 +1,41 @@
+
+#heading{
+    text-align: center;
+}
+#items{
+    text-align: center;
+}
+.laptopbag{
+    
+    border-color: blue;
+    border-radius: 30px;
+    color: rgb(73, 84, 113);
+    background-color: rgb(226, 237, 237);
+    
+}
+
+.headphones{
+    
+    
+    border-color: blue;
+    border-radius: 30px;
+    color: rgb(62, 51, 82);
+    background-color: rgb(226, 237, 237);
+
+}
+
+.mouse{
+   
+    border-color: blue;
+    border-radius: 30px;
+    color: rgb(62, 51, 82);
+    background-color: rgb(226, 237, 237);
+
+}
+
+#heading{
+    color: blueviolet;
+}
+#list{
+    text-align: center;
+}
